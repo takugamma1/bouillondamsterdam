@@ -24,7 +24,7 @@ The one exception to “settings only” is a few short rules in the theme edito
 | --- | --- |
 | Bordeaux `#5C0018`, white, soft pink `#EBDDE1` for thin lines | Theme settings › Colours |
 | Wide lettering | Anybody 400 / 600 / 700, the closest font Shopify offers to the restaurant’s Transducer |
-| Curved edges | `bda-curve-white.png` (under the hero), `bda-curve-white-top.png` (above the footer) |
+| Curved edges | no picture: cut out of the hero and footer with Custom CSS |
 | Red paper gradient | `bda-bordeaux-paper.jpg` with the theme’s gradient overlay |
 | Rounding | Photos 14, product photo 18, buttons 12, size buttons 10, category buttons fully round |
 
