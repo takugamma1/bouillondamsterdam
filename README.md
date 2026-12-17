@@ -2,7 +2,9 @@
 
 Shopify **Horizon 4.3.0**, set up as a small merch shop. Layout, spacing and copy follow the “Bouillon Merch Shop v2” HTML template; colours, paper, red gradient, curves and lettering follow [bouillondamsterdam.nl](https://www.bouillondamsterdam.nl).
 
-No custom code: only the theme’s own sections, blocks and settings (`config/settings_data.json`, `templates/*.json`, `sections/*-group.json`) and wording in `locales/nl.json` and `locales/en.default.json`.
+No theme files were changed or added: only the theme’s own sections, blocks and settings (`config/settings_data.json`, `templates/*.json`, `sections/*-group.json`) and wording in `locales/nl.json` and `locales/en.default.json`.
+
+The one exception to “settings only” is three short rules in the theme editor’s own **Custom CSS** boxes, because Horizon has no setting for them: the hero text is centred on phones (it is left on desktop), and the hero and footer texts line up with the logo on very wide screens.
 
 **This branch (`main`) is connected to the live theme. Every push goes live.**
 
@@ -26,12 +28,18 @@ No custom code: only the theme’s own sections, blocks and settings (`config/se
 | Red paper gradient | `bda-bordeaux-paper.jpg` with the theme’s gradient overlay |
 | Rounding | Photos 14, product photo 18, buttons 12, size buttons 10, category buttons fully round |
 
+## Category pictures
+
+`bda-collectie-kleding.jpg`, `bda-collectie-a-table.jpg` and `bda-collectie-snuisterijen.jpg` are one series: one real product at the same white-clothed table, with the restaurant’s own dining room out of focus behind it. Keep new ones 3:2 (1800 × 1200) with the product in the middle.
+
 ## Needed in Shopify admin
 
 - **Content › Files**: all `bda-*` images under exactly these names.
 - **Collections**: `all` (À la carte, sorted by hand), `kleding`, `a-table`, `snuisterijen`. The last three use the theme template with the same name.
+- **Colour bubbles**: the option “Kleur” of a product must be linked to Shopify’s “Color” (product page in the admin, link icon beside the option). The bubble takes its colour from there: Bordeaux `#5C0018`, Noir `#1D1B1B`, Beige `#DED0BB`.
 - **Menu** `main-menu`: Shop → `/collections/all`.
-- **Languages**: Dutch is the default, English sits at `/en`. Texts in the JSON files are Dutch; their English versions are stored in Shopify’s translations, not in this repo.
+- **Languages**: Dutch is the default. The header has a language switcher that appears as soon as English is added in Settings › Languages. Texts in the JSON files are Dutch; English versions are stored in Shopify’s translations, not in this repo.
+- **Customer accounts**: “Show sign-in links” is off, so there is no login in the header.
 - **Policies**: the footer links to the privacy policy. The “Voorwaarden” link is in the footer but hidden, because the terms of service are still empty (Settings › Policies). Fill them in, then switch the text block “terms” back on in the theme editor.
 
-When the number of products in a category changes, update “Bekijk 7 →” on the home page tiles by hand.
+When the number of products in a category changes, update “Bekijk 6 →” on the home page tiles by hand.
