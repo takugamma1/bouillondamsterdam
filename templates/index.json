@@ -144,9 +144,7 @@
         "vertical_alignment": "flex-start",
         "gap": 20,
         "section_width": "page-width",
-        "background_media": "image",
-        "background_image": "shopify://shop_images/bda-papier.jpg",
-        "background_image_position": "cover",
+        "background_media": "none",
         "padding-block-start": 32,
         "padding-block-end": 48
       },
@@ -167,7 +165,7 @@
             "tile_image": {
               "type": "image",
               "settings": {
-                "image": "shopify://shop_images/bda-collectie-kleding.jpg",
+                "image": "shopify://shop_images/bda-categorie-kleding.jpg",
                 "image_ratio": "adapt",
                 "width": "fill",
                 "width_mobile": "fill",
@@ -287,7 +285,7 @@
             "tile_image": {
               "type": "image",
               "settings": {
-                "image": "shopify://shop_images/bda-collectie-a-table.jpg",
+                "image": "shopify://shop_images/bda-categorie-a-table.jpg",
                 "image_ratio": "adapt",
                 "width": "fill",
                 "width_mobile": "fill",
@@ -407,7 +405,7 @@
             "tile_image": {
               "type": "image",
               "settings": {
-                "image": "shopify://shop_images/bda-collectie-snuisterijen.jpg",
+                "image": "shopify://shop_images/bda-categorie-snuisterijen.jpg",
                 "image_ratio": "adapt",
                 "width": "fill",
                 "width_mobile": "fill",

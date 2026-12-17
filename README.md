@@ -12,7 +12,7 @@ The one exception to “settings only” is three short rules in the theme edito
 
 | Page | File | What is on it |
 | --- | --- | --- |
-| Home | `templates/index.json` | Hero, three category tiles on crumpled paper, “À la carte” grid (first 12 products) |
+| Home | `templates/index.json` | Hero, three category tiles, “À la carte” grid (first 12 products) |
 | All products | `templates/collection.json` | Category buttons and every product |
 | Categories | `templates/collection.kleding.json`, `.a-table.json`, `.snuisterijen.json` | Same page with that category button filled in |
 | Product | `templates/product.json` | Photos, size or colour, quantity, “In mandje”, delivery lines |
@@ -30,7 +30,7 @@ The one exception to “settings only” is three short rules in the theme edito
 
 ## Category pictures
 
-`bda-collectie-kleding.jpg`, `bda-collectie-a-table.jpg` and `bda-collectie-snuisterijen.jpg` are one series: one real product at the same white-clothed table, with the restaurant’s own dining room out of focus behind it. Keep new ones 3:2 (1800 × 1200) with the product in the middle.
+`bda-categorie-kleding.jpg`, `bda-categorie-a-table.jpg` and `bda-categorie-snuisterijen.jpg` are one series: one product on a clean white table with the thin bordeaux line of the restaurant’s own table paper. The line sits at the same height in all three, so it runs through the row. Keep new ones 3:2 (1800 × 1200), product in the middle, line 98 px from the bottom.
 
 ## Needed in Shopify admin
 
