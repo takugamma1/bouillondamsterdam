@@ -69,7 +69,7 @@
   },
   "actions": {
     // Quick add button on product cards, shortened version of add to cart
-    "add": "Add",
+    "add": "Add to cart",
     "add_to_cart": "Add to cart",
     // Success message shown after adding item to cart
     "added": "Added",
@@ -78,7 +78,7 @@
     "back": "Back",
     "back_to": "Back to {{ title }}",
     "back_to_main_menu": "Back to main menu",
-    "choose": "Choose",
+    "choose": "Quick add",
     // Button to reset current selection or input
     "clear": "Clear",
     // Button to remove all applied product filters
@@ -171,13 +171,13 @@
     "account_orders": "Orders",
     "account_profile": "Profile",
     "blog_details_separator": "|",
-    "cart_estimated_total": "Estimated total",
+    "cart_estimated_total": "Total",
     "cart_title": "Cart",
     "cart_subtotal": "Subtotal",
-    "cart_total": "Cart total",
-    "checkout": "Check out",
+    "cart_total": "Total",
+    "checkout": "Checkout",
     "collection_placeholder": "Collection title",
-    "discount_code": "Discount code",
+    "discount_code": "Staff or discount code?",
     "shipping_discount_error": "Shipping discounts are shown at checkout after adding an address",
     "discount_code_error": "Discount code cannot be applied to your cart",
     "discounts": "Discounts",
@@ -306,7 +306,7 @@
     "each_abbreviation": "ea",
     "price_at": "at",
     "price_range": "Price range",
-    "your_cart_is_empty": "Your cart is empty",
+    "your_cart_is_empty": "Your cart is empty.",
     "product_count": "Product count",
     "errors": "Errors",
     "wrong_password": "Wrong password",
@@ -358,7 +358,7 @@
     "product": {
       "add_to_cart": "Add to cart",
       "adding_to_cart": "Adding...",
-      "added_to_cart": "Added to cart",
+      "added_to_cart": "Added",
       "add_to_cart_error": "Error adding to cart",
       "quantity_error_max": "This item has a maximum of {{ maximum }}",
       "sold_out": "Sold out",

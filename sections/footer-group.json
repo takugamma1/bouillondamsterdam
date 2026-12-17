@@ -4,351 +4,321 @@
   "sections": {
     "footer_main": {
       "type": "footer",
+      "settings": {
+        "section_width": "full-width",
+        "gap": 0,
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      },
       "blocks": {
-        "footer_address": {
+        "footer_red_paper": {
           "type": "group",
           "settings": {
             "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "open_in_new_tab": false,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "footer_address_title": {
-              "type": "text",
-              "settings": {
-                "text": "<h5>Bouillon d’Amsterdam</h5>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h5",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "footer_address_text": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Nieuwezijds Voorburgwal 176-180<br>1012 SJ Amsterdam</p><p><a href=\"https://wa.me/31202279889\" target=\"_blank\">Whatsapp</a><br><a href=\"https://www.bouillondamsterdam.nl\" target=\"_blank\">bouillondamsterdam.nl</a></p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "paragraph",
-                "font": "var(--font-body--family)",
-                "font_size": "0.875rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "footer_social": {
-              "type": "social-links",
-              "settings": {
-                "icon_color": "{{ settings.color_palette.foreground }}",
-                "instagram_url": "https://www.instagram.com/bouillondamsterdam/",
-                "tiktok_url": "https://www.tiktok.com/@bouillondamsterdam",
-                "custom_url": "https://www.tripadvisor.com/Restaurant_Review-g188590-d34167296-Reviews-Bouillon_d_Amsterdam-Amsterdam_North_Holland_Province.html"
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "footer_address_title",
-            "footer_address_text",
-            "footer_social"
-          ]
-        },
-        "footer_logo": {
-          "type": "group",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "center",
-            "vertical_alignment": "center",
-            "align_baseline": false,
             "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 28,
             "width": "fill",
-            "custom_width": 100,
             "width_mobile": "fill",
-            "custom_width_mobile": 100,
             "height": "fit",
-            "custom_height": 100,
-            "background_media": "none",
-            "video_position": "cover",
+            "background_media": "image",
+            "background_image": "shopify://shop_images/bda-bordeaux-paper.jpg",
             "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "open_in_new_tab": false,
+            "toggle_overlay": true,
+            "overlay_color": "#5c0018",
+            "overlay_style": "gradient",
+            "gradient_direction": "to bottom",
             "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-block-end": 28
           },
           "blocks": {
-            "footer_wordmark": {
+            "footer_curve": {
               "type": "image",
               "settings": {
-                "image": "shopify://shop_images/bda-logo.png",
-                "link": "/",
+                "image": "shopify://shop_images/bda-curve-white-top.png",
                 "image_ratio": "adapt",
-                "width": "custom",
-                "custom_width": 60,
-                "width_mobile": "custom",
-                "custom_width_mobile": 55,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "footer_wordmark"
-          ]
-        },
-        "footer_newsletter": {
-          "type": "group",
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 12,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "open_in_new_tab": false,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "footer_newsletter_title": {
-              "type": "text",
-              "settings": {
-                "text": "<h5>Wat er suddert, hoor je hier.</h5>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h5",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "footer_newsletter_text": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Meld je aan voor onze nieuwsbrief.</p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "paragraph",
-                "font": "var(--font-body--family)",
-                "font_size": "0.875rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "footer_email_signup": {
-              "type": "email-signup",
-              "settings": {
                 "width": "fill",
-                "custom_width": 100,
-                "heading_preset": "h5",
-                "border_style": "all",
-                "input_style": "custom",
-                "border_width": 1,
-                "border_radius": 10,
-                "input_background_color": "{{ settings.color_palette.background }}",
-                "input_text_color": "{{ settings.color_palette.foreground }}",
-                "input_border_color": "{{ settings.color_palette.foreground }}",
-                "input_type_preset": "paragraph",
-                "style_class": "button-unstyled",
-                "display_type": "arrow",
-                "label": "Aanmelden",
-                "integrated_button": true,
-                "button_type_preset": "paragraph",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
+                "width_mobile": "fill"
               },
               "blocks": {}
+            },
+            "footer_columns": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "gap": 20,
+                "width": "custom",
+                "width_mobile": "custom",
+                "height": "fit",
+                "custom_width": 95,
+                "custom_width_mobile": 92,
+                "padding-block-start": 28,
+                "padding-block-end": 0
+              },
+              "blocks": {
+                "footer_centrum": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "gap": 8,
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "height": "fit"
+                  },
+                  "blocks": {
+                    "footer_title": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h3>Bouillon d’Amsterdam</h3>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "h5",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    },
+                    "footer_text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Nieuwezijds Voorburgwal 176–180<br/>1012 SJ Amsterdam</p>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "0.875rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "footer_title",
+                    "footer_text"
+                  ]
+                },
+                "footer_petit": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "gap": 8,
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "height": "fit"
+                  },
+                  "blocks": {
+                    "footer_title": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h3>Le Petit Bouillon d’Amsterdam</h3>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "h5",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    },
+                    "footer_text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Stadionweg 320<br/>1076 VW Amsterdam</p>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "0.875rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "footer_title",
+                    "footer_text"
+                  ]
+                },
+                "footer_contact": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "gap": 8,
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "height": "fit"
+                  },
+                  "blocks": {
+                    "footer_title": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h3>La boutique</h3>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "h5",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    },
+                    "footer_text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><a href=\"mailto:boutique@bouillondamsterdam.nl\" title=\"boutique@bouillondamsterdam.nl\">boutique@bouillondamsterdam.nl</a><br/><a href=\"https://www.instagram.com/bouillondamsterdam/\" title=\"Instagram\">Instagram</a></p>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "0.875rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "footer_title",
+                    "footer_text"
+                  ]
+                }
+              },
+              "block_order": [
+                "footer_centrum",
+                "footer_petit",
+                "footer_contact"
+              ]
+            },
+            "footer_bottom": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "space-between",
+                "vertical_alignment": "center",
+                "gap": 16,
+                "width": "custom",
+                "width_mobile": "custom",
+                "height": "fit",
+                "custom_width": 95,
+                "custom_width_mobile": 92
+              },
+              "blocks": {
+                "footer_copyright": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>© 2026 Bouillon d’Amsterdam</p>",
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "0.875rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "#ffffff"
+                  },
+                  "blocks": {}
+                },
+                "footer_legal": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "gap": 20,
+                    "width": "fit-content",
+                    "width_mobile": "fit-content",
+                    "height": "fit"
+                  },
+                  "blocks": {
+                    "terms": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><a href=\"/policies/terms-of-service\" title=\"Voorwaarden\">Voorwaarden</a></p>",
+                        "width": "fit-content",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "0.875rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    },
+                    "privacy": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><a href=\"/policies/privacy-policy\" title=\"Privacy\">Privacy</a></p>",
+                        "width": "fit-content",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "custom",
+                        "font": "var(--font-body--family)",
+                        "font_size": "0.875rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "#ffffff"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "terms",
+                    "privacy"
+                  ]
+                }
+              },
+              "block_order": [
+                "footer_copyright",
+                "footer_legal"
+              ]
             }
           },
           "block_order": [
-            "footer_newsletter_title",
-            "footer_newsletter_text",
-            "footer_email_signup"
+            "footer_curve",
+            "footer_columns",
+            "footer_bottom"
           ]
         }
       },
       "block_order": [
-        "footer_address",
-        "footer_logo",
-        "footer_newsletter"
-      ],
-      "name": "t:names.footer",
-      "settings": {
-        "section_width": "page-width",
-        "gap": 20,
-        "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 56,
-        "padding-block-end": 56
-      }
-    },
-    "footer_utilities": {
-      "type": "footer-utilities",
-      "blocks": {
-        "footer_copyright": {
-          "type": "footer-copyright",
-          "settings": {
-            "show_powered_by": false,
-            "text_color": "{{ settings.color_palette.background }}",
-            "font_size": "0.75rem",
-            "case": "none"
-          },
-          "blocks": {}
-        },
-        "footer_policies": {
-          "type": "footer-policy-list",
-          "settings": {
-            "text_color": "{{ settings.color_palette.background }}",
-            "font_size": "0.75rem",
-            "case": "none"
-          },
-          "blocks": {}
-        },
-        "footer_social_links": {
-          "type": "social-links",
-          "settings": {
-            "icon_color": "{{ settings.color_palette.background }}",
-            "instagram_url": "https://www.instagram.com/bouillondamsterdam/",
-            "tiktok_url": "https://www.tiktok.com/@bouillondamsterdam"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "footer_copyright",
-        "footer_policies",
-        "footer_social_links"
-      ],
-      "name": "t:names.utilities",
-      "settings": {
-        "section_width": "page-width",
-        "gap": 24,
-        "divider_thickness": 0,
-        "divider_color": "{{ settings.color_palette.foreground }}",
-        "background_color": "{{ settings.color_palette.foreground }}",
-        "padding-block-start": 20,
-        "padding-block-end": 20
-      }
+        "footer_red_paper"
+      ]
     }
   },
   "order": [
-    "footer_main",
-    "footer_utilities"
+    "footer_main"
   ]
 }

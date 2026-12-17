@@ -1,0 +1,374 @@
+{
+  "sections": {
+    "heading": {
+      "type": "section",
+      "name": "Titel en categorieën",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "center",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 56,
+        "padding-block-end": 0
+      },
+      "blocks": {
+        "collection_title": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>À la carte</h1>",
+            "width": "fit-content",
+            "max_width": "none",
+            "alignment": "left",
+            "type_preset": "h2"
+          },
+          "blocks": {}
+        },
+        "collection_chips": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "gap": 8,
+            "width": "fit-content",
+            "width_mobile": "fill",
+            "height": "fit"
+          },
+          "blocks": {
+            "chip_alles": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "gap": 0,
+                "width": "fit-content",
+                "width_mobile": "fit-content",
+                "height": "fit",
+                "link": "shopify://collections/all",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 100,
+                "padding-block-start": 8,
+                "padding-block-end": 8,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
+              },
+              "blocks": {
+                "chip_text": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Alles</p>",
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.875rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "nowrap",
+                    "text_color": "{{ settings.color_palette.foreground }}"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "chip_text"
+              ]
+            },
+            "chip_kleding": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "gap": 0,
+                "width": "fit-content",
+                "width_mobile": "fit-content",
+                "height": "fit",
+                "link": "shopify://collections/kleding",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 100,
+                "padding-block-start": 8,
+                "padding-block-end": 8,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
+              },
+              "blocks": {
+                "chip_text": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Kleding</p>",
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.875rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "nowrap",
+                    "text_color": "{{ settings.color_palette.foreground }}"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "chip_text"
+              ]
+            },
+            "chip_a_table": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "gap": 0,
+                "width": "fit-content",
+                "width_mobile": "fit-content",
+                "height": "fit",
+                "link": "shopify://collections/a-table",
+                "background_color": "{{ settings.color_palette.foreground }}",
+                "border": "solid",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "{{ settings.color_palette.foreground }}",
+                "border_radius": 100,
+                "padding-block-start": 8,
+                "padding-block-end": 8,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
+              },
+              "blocks": {
+                "chip_text": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>À table</p>",
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.875rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "nowrap",
+                    "text_color": "#ffffff"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "chip_text"
+              ]
+            },
+            "chip_snuisterijen": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "gap": 0,
+                "width": "fit-content",
+                "width_mobile": "fit-content",
+                "height": "fit",
+                "link": "shopify://collections/snuisterijen",
+                "background_color": "{{ settings.color_palette.background }}",
+                "border": "solid",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "{{ settings.color_palette.color2 }}",
+                "border_radius": 100,
+                "padding-block-start": 8,
+                "padding-block-end": 8,
+                "padding-inline-start": 16,
+                "padding-inline-end": 16
+              },
+              "blocks": {
+                "chip_text": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Snuisterijen</p>",
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.875rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "nowrap",
+                    "text_color": "{{ settings.color_palette.foreground }}"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "chip_text"
+              ]
+            }
+          },
+          "block_order": [
+            "chip_alles",
+            "chip_kleding",
+            "chip_a_table",
+            "chip_snuisterijen"
+          ]
+        }
+      },
+      "block_order": [
+        "collection_title",
+        "collection_chips"
+      ]
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "layout_type": "grid",
+        "product_card_size": "medium",
+        "mobile_product_card_size": "small",
+        "enable_infinite_scroll": true,
+        "product_grid_width": "centered",
+        "full_width_on_mobile": false,
+        "columns_gap_horizontal": 20,
+        "columns_gap_vertical": 28,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 32,
+        "padding-block-end": 80
+      },
+      "blocks": {
+        "filters": {
+          "type": "filters",
+          "static": true,
+          "settings": {
+            "enable_filtering": false,
+            "enable_sorting": false,
+            "enable_grid_density": false
+          },
+          "blocks": {}
+        },
+        "product-card": {
+          "type": "_product-card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 12
+          },
+          "blocks": {
+            "gallery": {
+              "type": "_product-card-gallery",
+              "settings": {
+                "image_ratio": "portrait",
+                "border_radius": 14
+              },
+              "blocks": {}
+            },
+            "info": {
+              "type": "_product-card-group",
+              "settings": {
+                "content_direction": "column",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "gap": 4,
+                "width": "fill",
+                "width_mobile": "fill",
+                "height": "fit"
+              },
+              "blocks": {
+                "title_price": {
+                  "type": "_product-card-group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": true,
+                    "horizontal_alignment": "space-between",
+                    "vertical_alignment": "flex-start",
+                    "gap": 8,
+                    "width": "fill",
+                    "width_mobile": "fill",
+                    "height": "fit"
+                  },
+                  "blocks": {
+                    "product_title": {
+                      "type": "product-title",
+                      "settings": {
+                        "width": "fit-content",
+                        "max_width": "none",
+                        "type_preset": "h5",
+                        "wrap": "pretty"
+                      },
+                      "blocks": {}
+                    },
+                    "price": {
+                      "type": "price",
+                      "settings": {
+                        "show_sale_price_first": true,
+                        "show_installments": false,
+                        "show_tax_info": false,
+                        "type_preset": "h5",
+                        "width": "fit-content"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "product_title",
+                    "price"
+                  ]
+                },
+                "category": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>{{ closest.product.type }}</p>",
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "0.75rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "#5c0018bf"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "title_price",
+                "category"
+              ]
+            }
+          },
+          "block_order": [
+            "gallery",
+            "info"
+          ]
+        }
+      }
+    }
+  },
+  "order": [
+    "heading",
+    "main"
+  ]
+}

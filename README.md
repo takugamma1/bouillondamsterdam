@@ -1,30 +1,37 @@
-# Bouillon d’Amsterdam — merch shop (Shopify Horizon)
+# Bouillon d’Amsterdam: La boutique (Shopify Horizon)
 
-Shopify **Horizon 4.3.0** theme configured to look like [bouillondamsterdam.nl](https://www.bouillondamsterdam.nl):
-no custom code, only theme settings, section groups and JSON templates.
+Shopify **Horizon 4.3.0**, set up as a small merch shop. Layout, spacing and copy follow the “Bouillon Merch Shop v2” HTML template; colours, paper, red gradient, curves and lettering follow [bouillondamsterdam.nl](https://www.bouillondamsterdam.nl).
 
-## Design mapping
+No custom code: only the theme’s own sections, blocks and settings (`config/settings_data.json`, `templates/*.json`, `sections/*-group.json`) and wording in `locales/nl.json` and `locales/en.default.json`.
 
-| Their site | Theme setting |
+**This branch (`main`) is connected to the live theme. Every push goes live.**
+
+## Pages
+
+| Page | File | What is on it |
+| --- | --- | --- |
+| Home | `templates/index.json` | Hero, three category tiles on crumpled paper, “À la carte” grid (first 12 products) |
+| All products | `templates/collection.json` | Category buttons and every product |
+| Categories | `templates/collection.kleding.json`, `.a-table.json`, `.snuisterijen.json` | Same page with that category button filled in |
+| Product | `templates/product.json` | Photos, size or colour, quantity, “In mandje”, delivery lines |
+| Header, footer | `sections/header-group.json`, `sections/footer-group.json` | Logo, Shop, language, cart; both restaurant addresses on red paper |
+
+## Brand settings
+
+| Brand element | Where |
 | --- | --- |
-| Bordeaux `#5C0018` (their "black") | `color_palette.foreground`, bordeaux bands, footer bar, add-to-cart |
-| Ink navy `#15102C` announcement bar | `color_palette.color1`, header announcement |
-| White crumpled paper background | `assets/bda-paper-background.jpg` as section background image (home hero, collection heading) |
-| Bordeaux tint over the interior photo | Hero section, overlay style **gradient**, `#5c0018e6` |
-| Transducer / Poppins sans | Poppins 400 / 600 / 700 (body, subheading, heading) |
-| Espiritu brush script | Kaushan Script (accent font, used by `h1` and `h3` presets) |
-| Square 1px outlined buttons | Primary button: transparent, 1px bordeaux border, radius 0 |
-| 10px form fields, 12px panels | `inputs_border_radius: 10`, `popover_border_radius: 12` |
+| Bordeaux `#5C0018`, white, soft pink `#EBDDE1` for thin lines | Theme settings › Colours |
+| Wide lettering | Anybody 400 / 600 / 700, the closest font Shopify offers to the restaurant’s Transducer |
+| Curved edges | `bda-curve-white.png` (under the hero), `bda-curve-white-top.png` (above the footer) |
+| Red paper gradient | `bda-bordeaux-paper.jpg` with the theme’s gradient overlay |
+| Rounding | Photos 14, product photo 18, buttons 12, size buttons 10, category buttons fully round |
 
-## One-time setup in Shopify admin
+## Needed in Shopify admin
 
-1. **Connect this repo** — Online Store › Themes › Add theme › Connect from GitHub › `takugamma1/bouillondamsterdam`, branch `main`.
-2. **Upload the brand images** to Content › Files with exactly these names (the templates reference them as `shopify://shop_images/...`). Copies are in `assets/`:
-   - `bda-icon-bordeaux.png` (header logo + favicon)
-   - `bda-logo.png` (footer wordmark)
-   - `bda-paper-background.jpg` (paper texture)
-   - `bda-westereiffel.png` (Eiffel line drawing in the hero)
-   - `bda-food.jpg`, `bda-interior.jpg` (home page photos)
-3. **Navigation** — create the `Main menu` (Online Store › Navigation), e.g. *Merch* → `/collections/all`, *Over ons* → `https://www.bouillondamsterdam.nl/overons`, *Contact* → `/pages/contact`.
-4. **Products** — add the merch products; the home page and `/collections/all` show them automatically.
-5. **Language** — the theme ships Dutch translations (`locales/nl.json`); set Dutch as the store language under Settings › Languages so cart, checkout and system text match the Dutch page copy.
+- **Content › Files**: all `bda-*` images under exactly these names.
+- **Collections**: `all` (À la carte, sorted by hand), `kleding`, `a-table`, `snuisterijen`. The last three use the theme template with the same name.
+- **Menu** `main-menu`: Shop → `/collections/all`.
+- **Languages**: Dutch is the default, English sits at `/en`. Texts in the JSON files are Dutch; their English versions are stored in Shopify’s translations, not in this repo.
+- **Policies**: the footer links to the terms of service and the privacy policy, so both must be filled in.
+
+When the number of products in a category changes, update “Bekijk 7 →” on the home page tiles by hand.
