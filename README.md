@@ -32,6 +32,6 @@ No custom code: only the theme’s own sections, blocks and settings (`config/se
 - **Collections**: `all` (À la carte, sorted by hand), `kleding`, `a-table`, `snuisterijen`. The last three use the theme template with the same name.
 - **Menu** `main-menu`: Shop → `/collections/all`.
 - **Languages**: Dutch is the default, English sits at `/en`. Texts in the JSON files are Dutch; their English versions are stored in Shopify’s translations, not in this repo.
-- **Policies**: the footer links to the terms of service and the privacy policy, so both must be filled in.
+- **Policies**: the footer links to the privacy policy. The “Voorwaarden” link is in the footer but hidden, because the terms of service are still empty (Settings › Policies). Fill them in, then switch the text block “terms” back on in the theme editor.
 
 When the number of products in a category changes, update “Bekijk 7 →” on the home page tiles by hand.

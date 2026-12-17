@@ -273,7 +273,8 @@
                         "wrap": "pretty",
                         "text_color": "#ffffff"
                       },
-                      "blocks": {}
+                      "blocks": {},
+                      "disabled": true
                     },
                     "privacy": {
                       "type": "text",
