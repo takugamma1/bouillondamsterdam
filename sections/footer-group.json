@@ -316,6 +316,9 @@
       },
       "block_order": [
         "footer_red_paper"
+      ],
+      "custom_css": [
+        ".group-block .group-block {max-width: 90rem;}"
       ]
     }
   },

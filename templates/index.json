@@ -13,10 +13,10 @@
         "content_direction": "column",
         "horizontal_alignment_flex_direction_column": "center",
         "vertical_alignment_flex_direction_column": "flex-end",
-        "gap": 8,
+        "gap": 0,
         "section_width": "full-width",
         "section_height": "custom",
-        "section_height_custom": 68,
+        "section_height_custom": 48,
         "background_color": "{{ settings.color_palette.foreground }}",
         "toggle_overlay": false,
         "padding-block-start": 0,
@@ -28,17 +28,28 @@
           "settings": {
             "content_direction": "column",
             "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
             "gap": 16,
             "width": "custom",
             "width_mobile": "custom",
-            "height": "fit",
+            "height": "fill",
             "custom_width": 95,
             "custom_width_mobile": 92,
-            "padding-block-start": 56,
-            "padding-block-end": 28
+            "padding-block-start": 24,
+            "padding-block-end": 16
           },
           "blocks": {
+            "hero_space_top": {
+              "type": "spacer",
+              "settings": {
+                "size": "pixel",
+                "pixel_size": 0,
+                "custom_mobile_size": true,
+                "size_mobile": "pixel",
+                "pixel_size_mobile": 44
+              },
+              "blocks": {}
+            },
             "hero_title": {
               "type": "text",
               "settings": {
@@ -56,7 +67,7 @@
               "settings": {
                 "text": "<p>Schorten, kommen en bravoure uit de Parijse bouillon in hartje Amsterdam. Gratis verzending vanaf € 50.</p>",
                 "width": "fit-content",
-                "max_width": "narrow",
+                "max_width": "normal",
                 "alignment": "left",
                 "type_preset": "custom",
                 "font": "var(--font-body--family)",
@@ -82,12 +93,25 @@
                 "custom_button_border": "{{ settings.color_palette.background }}"
               },
               "blocks": {}
+            },
+            "hero_space_bottom": {
+              "type": "spacer",
+              "settings": {
+                "size": "pixel",
+                "pixel_size": 0,
+                "custom_mobile_size": true,
+                "size_mobile": "pixel",
+                "pixel_size_mobile": 44
+              },
+              "blocks": {}
             }
           },
           "block_order": [
+            "hero_space_top",
             "hero_title",
             "hero_copy",
-            "hero_button"
+            "hero_button",
+            "hero_space_bottom"
           ]
         },
         "hero_curve": {
@@ -104,6 +128,10 @@
       "block_order": [
         "hero_text",
         "hero_curve"
+      ],
+      "custom_css": [
+        ".group-block {max-width: 90rem;}",
+        "@media screen and (max-width: 749px) {.group-block-content {align-items: center;} .text-block {--text-align-default: center; align-items: center; text-align: center;}}"
       ]
     },
     "categories": {
@@ -119,8 +147,8 @@
         "background_media": "image",
         "background_image": "shopify://shop_images/bda-papier.jpg",
         "background_image_position": "cover",
-        "padding-block-start": 56,
-        "padding-block-end": 56
+        "padding-block-start": 32,
+        "padding-block-end": 48
       },
       "blocks": {
         "tile_kleding": {
@@ -193,7 +221,7 @@
                     "tile_cta": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Bekijk 7 →</p>",
+                        "text": "<p>Bekijk 6 →</p>",
                         "width": "100%",
                         "max_width": "none",
                         "alignment": "right",
