@@ -4,7 +4,7 @@ Shopify **Horizon 4.3.0**, set up as a small merch shop. Layout, spacing and cop
 
 No theme files were changed or added: only the theme’s own sections, blocks and settings (`config/settings_data.json`, `templates/*.json`, `sections/*-group.json`) and wording in `locales/nl.json` and `locales/en.default.json`.
 
-The one exception to “settings only” is a few short rules in the theme editor’s own **Custom CSS** boxes, because Horizon has no setting for them: the hero text is centred on phones (it is left on desktop), the hero and footer texts line up with the logo on very wide screens, and the language switcher in the header shows a flag (Dutch flag on the Dutch shop, British flag on the English one).
+The one exception to “settings only” is a few short rules in the theme editor’s own **Custom CSS** boxes, because Horizon has no setting for them: the hero text is centred on phones (it is left on desktop), the hero and footer texts line up with the logo on very wide screens, and the language switcher in the header shows a flag (Dutch flag on the Dutch shop, British flag on the English one), the desktop header shows only the first menu item, and the curved edges of the hero and footer are cut out of the sections.
 
 **This branch (`main`) is connected to the live theme. Every push goes live.**
 
@@ -37,7 +37,7 @@ The one exception to “settings only” is a few short rules in the theme edito
 - **Content › Files**: all `bda-*` images under exactly these names.
 - **Collections**: `all` (À la carte, sorted by hand), `kleding`, `a-table`, `snuisterijen`. The last three use the theme template with the same name.
 - **Colour bubbles**: the option “Kleur” of a product must be linked to Shopify’s “Color” (product page in the admin, link icon beside the option). The bubble takes its colour from there: Bordeaux `#5C0018`, Noir `#1D1B1B`, Beige `#DED0BB`.
-- **Menu** `main-menu`: Shop (`/collections/all`), Kleding, À table, Snuisterijen. Phones show these in a bar under the logo and in the menu.
+- **Menu** `main-menu`: Shop (`/collections/all`), Kleding, À table, Snuisterijen. Desktop shows only the first item (Shop); phones show the whole menu, with the language flag, in the drawer.
 - **Languages**: Dutch is the default. The header has a language switcher that appears as soon as English is added in Settings › Languages. Texts in the JSON files are Dutch; English versions are stored in Shopify’s translations, not in this repo.
 - **Customer accounts**: “Show sign-in links” is off, so there is no login in the header.
 - **Policies**: the footer links to the privacy policy. The “Voorwaarden” link is in the footer but hidden, because the terms of service are still empty (Settings › Policies). Fill them in, then switch the text block “terms” back on in the theme editor.

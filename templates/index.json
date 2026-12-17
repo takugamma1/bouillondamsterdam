@@ -113,24 +113,14 @@
             "hero_button",
             "hero_space_bottom"
           ]
-        },
-        "hero_curve": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/bda-curve-white.png",
-            "image_ratio": "adapt",
-            "width": "fill",
-            "width_mobile": "fill"
-          },
-          "blocks": {}
         }
       },
       "block_order": [
-        "hero_text",
-        "hero_curve"
+        "hero_text"
       ],
       "custom_css": [
         ".group-block {max-width: 90rem;}",
+        ".hero {clip-path: circle(751vw at 50% calc(100% - 751vw));}",
         "@media screen and (max-width: 749px) {.group-block-content {align-items: center;} .text-block {--text-align-default: center; align-items: center; text-align: center;}}"
       ]
     },

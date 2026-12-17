@@ -29,20 +29,10 @@
             "overlay_color": "#5c0018",
             "overlay_style": "gradient",
             "gradient_direction": "to bottom",
-            "padding-block-start": 0,
+            "padding-block-start": 48,
             "padding-block-end": 28
           },
           "blocks": {
-            "footer_curve": {
-              "type": "image",
-              "settings": {
-                "image": "shopify://shop_images/bda-curve-white-top.png",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "width_mobile": "fill"
-              },
-              "blocks": {}
-            },
             "footer_columns": {
               "type": "group",
               "settings": {
@@ -308,7 +298,6 @@
             }
           },
           "block_order": [
-            "footer_curve",
             "footer_columns",
             "footer_bottom"
           ]
@@ -318,7 +307,8 @@
         "footer_red_paper"
       ],
       "custom_css": [
-        ".group-block .group-block {max-width: 90rem;}"
+        ".group-block .group-block {max-width: 90rem;}",
+        ".section-background, .section {mask-image: radial-gradient(circle 751vw at 50% calc(1.67vw - 751vw), transparent 100%, black calc(100% + 0.5px));}"
       ]
     }
   },
