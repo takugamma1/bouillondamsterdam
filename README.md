@@ -38,7 +38,7 @@ The one exception to “settings only” is a few short rules in the theme edito
 - **Collections**: `all` (À la carte, sorted by hand), `kleding`, `a-table`, `snuisterijen`. The last three use the theme template with the same name.
 - **Colour bubbles**: the option “Kleur” of a product must be linked to Shopify’s “Color” (product page in the admin, link icon beside the option). The bubble takes its colour from there: Bordeaux `#5C0018`, Noir `#1D1B1B`, Beige `#DED0BB`.
 - **Menu** `main-menu`: Shop (`/collections/all`), Kleding, À table, Snuisterijen. Desktop shows only the first item (Shop); phones show the whole menu, with the language flag, in the drawer.
-- **Languages**: Dutch is the default. The header has a language switcher that appears as soon as English is added in Settings › Languages. Texts in the JSON files are Dutch; English versions are stored in Shopify’s translations, not in this repo.
+- **Languages**: Dutch is the default. English is published too (Shopify’s free app Translate & Adapt); visitors switch with the flag in the header, or in the menu on phones. Texts in the JSON files are Dutch; English versions are stored in Shopify’s translations, not in this repo.
 - **Customer accounts**: “Show sign-in links” is off, so there is no login in the header.
 - **Policies**: the footer links to the privacy policy. The “Voorwaarden” link is in the footer but hidden, because the terms of service are still empty (Settings › Policies). Fill them in, then switch the text block “terms” back on in the theme editor.
 
