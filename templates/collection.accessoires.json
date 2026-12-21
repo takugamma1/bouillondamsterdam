@@ -133,7 +133,7 @@
                 "chip_text"
               ]
             },
-            "chip_a_table": {
+            "chip_accessoires": {
               "type": "group",
               "settings": {
                 "content_direction": "row",
@@ -144,7 +144,7 @@
                 "width": "fit-content",
                 "width_mobile": "fit-content",
                 "height": "fit",
-                "link": "shopify://collections/a-table",
+                "link": "shopify://collections/accessoires",
                 "background_color": "{{ settings.color_palette.foreground }}",
                 "border": "solid",
                 "border_width": 1,
@@ -160,7 +160,7 @@
                 "chip_text": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>À table</p>",
+                    "text": "<p>Accessoires</p>",
                     "width": "fit-content",
                     "max_width": "none",
                     "alignment": "left",
@@ -179,60 +179,12 @@
               "block_order": [
                 "chip_text"
               ]
-            },
-            "chip_snuisterijen": {
-              "type": "group",
-              "settings": {
-                "content_direction": "row",
-                "vertical_on_mobile": false,
-                "horizontal_alignment": "center",
-                "vertical_alignment": "center",
-                "gap": 0,
-                "width": "fit-content",
-                "width_mobile": "fit-content",
-                "height": "fit",
-                "link": "shopify://collections/snuisterijen",
-                "background_color": "{{ settings.color_palette.background }}",
-                "border": "solid",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_color": "{{ settings.color_palette.color2 }}",
-                "border_radius": 100,
-                "padding-block-start": 8,
-                "padding-block-end": 8,
-                "padding-inline-start": 16,
-                "padding-inline-end": 16
-              },
-              "blocks": {
-                "chip_text": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Snuisterijen</p>",
-                    "width": "fit-content",
-                    "max_width": "none",
-                    "alignment": "left",
-                    "type_preset": "custom",
-                    "font": "var(--font-subheading--family)",
-                    "font_size": "0.875rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "nowrap",
-                    "text_color": "{{ settings.color_palette.foreground }}"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "chip_text"
-              ]
             }
           },
           "block_order": [
             "chip_alles",
             "chip_kleding",
-            "chip_a_table",
-            "chip_snuisterijen"
+            "chip_accessoires"
           ]
         }
       },

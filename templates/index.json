@@ -209,126 +209,6 @@
                     "tile_cta": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Bekijk 6 →</p>",
-                        "width": "100%",
-                        "max_width": "none",
-                        "alignment": "right",
-                        "type_preset": "custom",
-                        "font": "var(--font-subheading--family)",
-                        "font_size": "0.875rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "nowrap"
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "tile_title",
-                    "tile_cta"
-                  ]
-                },
-                "tile_sub": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Schorten, shirts en sweaters</p>",
-                    "width": "fit-content",
-                    "max_width": "none",
-                    "alignment": "left",
-                    "type_preset": "custom",
-                    "font": "var(--font-body--family)",
-                    "font_size": "0.875rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "text_color": "#5c0018bf"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "tile_row",
-                "tile_sub"
-              ]
-            }
-          },
-          "block_order": [
-            "tile_image",
-            "tile_text"
-          ]
-        },
-        "tile_a_table": {
-          "type": "group",
-          "settings": {
-            "content_direction": "column",
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "gap": 14,
-            "width": "fill",
-            "width_mobile": "fill",
-            "height": "fit",
-            "link": "shopify://collections/a-table"
-          },
-          "blocks": {
-            "tile_image": {
-              "type": "image",
-              "settings": {
-                "image": "shopify://shop_images/bda-categorie-a-table.jpg",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "width_mobile": "fill",
-                "border_radius": 14
-              },
-              "blocks": {}
-            },
-            "tile_text": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "flex-start",
-                "gap": 4,
-                "width": "fill",
-                "width_mobile": "fill",
-                "height": "fit"
-              },
-              "blocks": {
-                "tile_row": {
-                  "type": "group",
-                  "settings": {
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "space-between",
-                    "vertical_alignment": "flex-end",
-                    "gap": 8,
-                    "width": "fill",
-                    "width_mobile": "fill",
-                    "height": "fit",
-                    "align_baseline": true
-                  },
-                  "blocks": {
-                    "tile_title": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<h2>À table</h2>",
-                        "width": "fit-content",
-                        "max_width": "none",
-                        "alignment": "left",
-                        "type_preset": "custom",
-                        "font": "var(--font-heading--family)",
-                        "font_size": "1.25rem",
-                        "line_height": "tight",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "nowrap"
-                      },
-                      "blocks": {}
-                    },
-                    "tile_cta": {
-                      "type": "text",
-                      "settings": {
                         "text": "<p>Bekijk 3 →</p>",
                         "width": "100%",
                         "max_width": "none",
@@ -352,7 +232,7 @@
                 "tile_sub": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Kommen, kopjes en karaffen</p>",
+                    "text": "<p>T-shirts, sweaters en voetbaljerseys</p>",
                     "width": "fit-content",
                     "max_width": "none",
                     "alignment": "left",
@@ -379,7 +259,7 @@
             "tile_text"
           ]
         },
-        "tile_snuisterijen": {
+        "tile_accessoires": {
           "type": "group",
           "settings": {
             "content_direction": "column",
@@ -389,7 +269,7 @@
             "width": "fill",
             "width_mobile": "fill",
             "height": "fit",
-            "link": "shopify://collections/snuisterijen"
+            "link": "shopify://collections/accessoires"
           },
           "blocks": {
             "tile_image": {
@@ -432,7 +312,7 @@
                     "tile_title": {
                       "type": "text",
                       "settings": {
-                        "text": "<h2>Snuisterijen</h2>",
+                        "text": "<h2>Accessoires</h2>",
                         "width": "fit-content",
                         "max_width": "none",
                         "alignment": "left",
@@ -472,7 +352,7 @@
                 "tile_sub": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Tassen, posters en pins</p>",
+                    "text": "<p>Casquettes, sportsokken en totes</p>",
                     "width": "fit-content",
                     "max_width": "none",
                     "alignment": "left",
@@ -502,8 +382,7 @@
       },
       "block_order": [
         "tile_kleding",
-        "tile_a_table",
-        "tile_snuisterijen"
+        "tile_accessoires"
       ]
     },
     "a_la_carte": {
@@ -656,7 +535,7 @@
                     "chip_text"
                   ]
                 },
-                "chip_a_table": {
+                "chip_accessoires": {
                   "type": "group",
                   "settings": {
                     "content_direction": "row",
@@ -667,7 +546,7 @@
                     "width": "fit-content",
                     "width_mobile": "fit-content",
                     "height": "fit",
-                    "link": "shopify://collections/a-table",
+                    "link": "shopify://collections/accessoires",
                     "background_color": "{{ settings.color_palette.background }}",
                     "border": "solid",
                     "border_width": 1,
@@ -683,54 +562,7 @@
                     "chip_text": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>À table</p>",
-                        "width": "fit-content",
-                        "max_width": "none",
-                        "alignment": "left",
-                        "type_preset": "custom",
-                        "font": "var(--font-subheading--family)",
-                        "font_size": "0.875rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "nowrap",
-                        "text_color": "{{ settings.color_palette.foreground }}"
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "chip_text"
-                  ]
-                },
-                "chip_snuisterijen": {
-                  "type": "group",
-                  "settings": {
-                    "content_direction": "row",
-                    "vertical_on_mobile": false,
-                    "horizontal_alignment": "center",
-                    "vertical_alignment": "center",
-                    "gap": 0,
-                    "width": "fit-content",
-                    "width_mobile": "fit-content",
-                    "height": "fit",
-                    "link": "shopify://collections/snuisterijen",
-                    "background_color": "{{ settings.color_palette.background }}",
-                    "border": "solid",
-                    "border_width": 1,
-                    "border_opacity": 100,
-                    "border_color": "{{ settings.color_palette.color2 }}",
-                    "border_radius": 100,
-                    "padding-block-start": 8,
-                    "padding-block-end": 8,
-                    "padding-inline-start": 16,
-                    "padding-inline-end": 16
-                  },
-                  "blocks": {
-                    "chip_text": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>Snuisterijen</p>",
+                        "text": "<p>Accessoires</p>",
                         "width": "fit-content",
                         "max_width": "none",
                         "alignment": "left",
@@ -754,8 +586,7 @@
               "block_order": [
                 "chip_alles",
                 "chip_kleding",
-                "chip_a_table",
-                "chip_snuisterijen"
+                "chip_accessoires"
               ]
             }
           },

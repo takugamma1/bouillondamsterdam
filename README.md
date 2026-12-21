@@ -12,9 +12,9 @@ The one exception to “settings only” is a few short rules in the theme edito
 
 | Page | File | What is on it |
 | --- | --- | --- |
-| Home | `templates/index.json` | Hero, three category tiles, “À la carte” grid (first 12 products) |
+| Home | `templates/index.json` | Hero, two category tiles, “À la carte” grid (first 12 products) |
 | All products | `templates/collection.json` | Category buttons and every product |
-| Categories | `templates/collection.kleding.json`, `.a-table.json`, `.snuisterijen.json` | Same page with that category button filled in |
+| Categories | `templates/collection.kleding.json`, `.accessoires.json` | Same page with that category button filled in |
 | Product | `templates/product.json` | Photos, size or colour, quantity, “In mandje”, delivery lines |
 | Header, footer | `sections/header-group.json`, `sections/footer-group.json` | Logo, Shop, language, cart; both restaurant addresses on red paper |
 
@@ -30,16 +30,16 @@ The one exception to “settings only” is a few short rules in the theme edito
 
 ## Category pictures
 
-`bda-categorie-kleding.jpg`, `bda-categorie-a-table.jpg` and `bda-categorie-snuisterijen.jpg` are one series: one product on a clean white table with the thin bordeaux line of the restaurant’s own table paper. The line sits at the same height in all three, so it runs through the row. Keep new ones 3:2 (1800 × 1200), product in the middle, line 98 px from the bottom.
+`bda-categorie-kleding.jpg` (the sweater, for Kleding) and `bda-categorie-snuisterijen.jpg` (the tote, for Accessoires) are one series: one product on a clean white table with the thin bordeaux line of the restaurant’s own table paper. The line sits at the same height in both, so it runs through the row. `bda-categorie-a-table.jpg` belongs to the same series and is no longer used. Keep new ones 3:2 (1800 × 1200), product in the middle, line 98 px from the bottom.
 
 ## Needed in Shopify admin
 
 - **Content › Files**: all `bda-*` images under exactly these names.
-- **Collections**: `all` (À la carte, sorted by hand), `kleding`, `a-table`, `snuisterijen`. The last three use the theme template with the same name.
-- **Colour bubbles**: the option “Kleur” of a product must be linked to Shopify’s “Color” (product page in the admin, link icon beside the option). The bubble takes its colour from there: Bordeaux `#5C0018`, Noir `#1D1B1B`, Beige `#DED0BB`.
-- **Menu** `main-menu`: Shop (`/collections/all`), Kleding, À table, Snuisterijen. Desktop shows only the first item (Shop); phones show the whole menu, with the language flag, in the drawer.
+- **Collections**: `all` (À la carte, sorted by hand), `kleding`, `accessoires`. The last two use the theme template with the same name.
+- **Colour bubbles**: the option “Kleur” of a product must be linked to Shopify’s “Color” (product page in the admin, link icon beside the option). The bubble takes its colour from there: Bordeaux `#5C0018`, Beige `#DED0BB` and Wit.
+- **Menu** `main-menu`: Shop (`/collections/all`), Kleding, Accessoires. Desktop shows only the first item (Shop); phones show the whole menu, with the language flag, in the drawer.
 - **Languages**: Dutch is the default. English is published too (Shopify’s free app Translate & Adapt); visitors switch with the flag in the header, or in the menu on phones. Texts in the JSON files are Dutch; English versions are stored in Shopify’s translations, not in this repo.
 - **Customer accounts**: “Show sign-in links” is off, so there is no login in the header.
 - **Policies**: the footer links to the privacy policy. The “Voorwaarden” link is in the footer but hidden, because the terms of service are still empty (Settings › Policies). Fill them in, then switch the text block “terms” back on in the theme editor.
 
-When the number of products in a category changes, update “Bekijk 6 →” on the home page tiles by hand.
+When the number of products in a category changes, update “Bekijk 3 →” on the home page tiles by hand.
