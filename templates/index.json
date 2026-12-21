@@ -53,7 +53,7 @@
             "hero_title": {
               "type": "text",
               "settings": {
-                "text": "<h1>Neem de tafel<br>mee naar huis.</h1>",
+                "text": "<h1>Neem de tafel<br>van de stad<br>mee naar huis</h1>",
                 "width": "fit-content",
                 "max_width": "none",
                 "alignment": "left",
@@ -65,7 +65,7 @@
             "hero_copy": {
               "type": "text",
               "settings": {
-                "text": "<p>Schorten, kommen en bravoure uit de Parijse bouillon in hartje Amsterdam. Gratis verzending vanaf € 50.</p>",
+                "text": "<p>Shop jouw favoriete Bouillon d’Amsterdam items!<br>Gratis verzending vanaf € 50.</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
