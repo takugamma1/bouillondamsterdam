@@ -30,7 +30,7 @@ The one exception to “settings only” is a few short rules in the theme edito
 
 ## Category pictures
 
-`bda-categorie-kleding.jpg` (the sweater, for Kleding) and `bda-categorie-snuisterijen.jpg` (the tote, for Accessoires) are one series: one product on a clean white table with the thin bordeaux line of the restaurant’s own table paper. The line sits at the same height in both, so it runs through the row. `bda-categorie-a-table.jpg` belongs to the same series and is no longer used. Keep new ones 3:2 (1800 × 1200), product in the middle, line 98 px from the bottom.
+`bda-categorie-kleding.jpg` (the sweater, for Kleding) and `bda-categorie-snuisterijen-v2.jpg` (the tote with the logo at its real size, 45% of the bag width, for Accessoires) are one series: one product on a clean white table with the thin bordeaux line of the restaurant’s own table paper. The line sits at the same height in both, so it runs through the row. `bda-categorie-a-table.jpg` belongs to the same series and is no longer used. Keep new ones 3:2 (1800 × 1200), product in the middle, line 98 px from the bottom.
 
 ## Needed in Shopify admin
 

@@ -275,7 +275,7 @@
             "tile_image": {
               "type": "image",
               "settings": {
-                "image": "shopify://shop_images/bda-categorie-snuisterijen.jpg",
+                "image": "shopify://shop_images/bda-categorie-snuisterijen-v2.jpg",
                 "image_ratio": "adapt",
                 "width": "fill",
                 "width_mobile": "fill",
